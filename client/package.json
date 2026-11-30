@@ -5,7 +5,7 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mercadopago/sdk-react": "^1.1.0",
+    "@mercadopago/sdk-react": "^1.2.0",
     "@mui/icons-material": "^5.16.8",
     "@mui/material": "^5.16.8",
     "@mui/x-data-grid": "^7.23.5",
@@ -29,7 +29,7 @@
     "react-scripts": "5.0.1",
     "react-toastify": "^11.2.0",
     "redux-thunk": "^3.1.0",
-    "styled-components": "^6.6.0",
+    "styled-components": "^6.7.0",
     "swiper": "^14.4.0",
     "web-vitals": "^6.2.3"
   },
